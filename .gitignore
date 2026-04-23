@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE/editor files
+.idea/
+.vscode/
+
+# Runtime files
+*.log
+
+# Local configuration and secrets
+.env
+.env.*
+dbConfig/db_config.ini
+
